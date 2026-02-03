@@ -1,0 +1,17 @@
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.Application.deps.json
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.Application.dll
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.Application.pdb
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.Domain.dll
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.WorkFlow.dll
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.Domain.pdb
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\bin\Debug\net8.0\ClearanceCycle.WorkFlow.pdb
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.csproj.AssemblyReference.cache
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.AssemblyInfoInputs.cache
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.AssemblyInfo.cs
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.csproj.CoreCompileInputs.cache
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\Clearanc.ECD3F60E.Up2Date
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.dll
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\refint\ClearanceCycle.Application.dll
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ClearanceCycle.Application.pdb
+C:\Users\mira.helmy\clearancemodule\ClearanceCycle.Application\obj\Debug\net8.0\ref\ClearanceCycle.Application.dll
